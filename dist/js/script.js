@@ -1,0 +1,7 @@
+async function loadData(){try{var e=await fetch("data.json");if(!e.ok)throw new Error("Помилка завантаження JSON");var t=await e.json();console.log("Дані JSON:",t),renderUserName(t.firstName,t.lastName),renderSkills(t.skills)}catch(e){console.error(e),alert("Помилка: не вдалося завантажити data.json")}}function renderUserName(e,t){document.getElementById("firstname").textContent=e,document.getElementById("lastname").textContent=t}function renderSkills(e){var t=document.getElementById("skills-container");t.innerHTML="";let a=document.createElement("div");a.classList.add("skills-grid"),e.forEach(e=>{var t=document.createElement("div");t.classList.add("skill"),t.innerHTML=`
+            <span class="skill-label">${e.name}</span>
+            <div class="bar-track" style="--val:${e.value};">
+                <div class="bar-fill"></div>
+                <div class="bar-thumb"></div>
+            </div>
+        `,a.appendChild(t)}),t.appendChild(a)}function initJobToggle(){document.querySelectorAll(".job-date").forEach(a=>{a.addEventListener("click",()=>{var e=a.nextElementSibling,t=a.querySelector(".arrow");e.classList.toggle("hidden"),t.classList.toggle("rotate")})})}console.log("LAB 5: AJAX loaded"),document.addEventListener("DOMContentLoaded",()=>{initJobToggle(),loadData()});

@@ -1,0 +1,11 @@
+{
+  "firstName": "ROMAN",
+  "lastName": "SVYSHCH",
+
+  "skills": [
+    { "name": "Adobe Photoshop", "value": "80%" },
+    { "name": "Adobe Illustrator", "value": "70%" },
+    { "name": "Microsoft Word", "value": "60%" },
+    { "name": "Microsoft PowerPoint", "value": "50%" }
+  ]
+}

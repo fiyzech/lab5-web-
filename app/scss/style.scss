@@ -1,0 +1,14 @@
+.hidden {
+  display: none !important;
+}
+
+.arrow {
+  display: inline-block;
+  margin-left: 6px;
+  transition: 0.3s ease;
+}
+
+.arrow.rotate {
+  transform: rotate(180deg);
+}
+
